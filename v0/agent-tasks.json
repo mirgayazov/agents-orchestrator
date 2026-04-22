@@ -1,0 +1,81 @@
+{
+  "defaults": {
+    "workspace": null,
+    "model": null,
+    "mode": null,
+    "yolo": true,
+    "trust": true,
+    "print": true,
+    "worktree": false,
+    "worktree_base": null,
+    "pre_run": null,
+    "extra_flags": null
+  },
+  "tasks": [
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "1. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_001.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_002.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_003.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_004.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "2. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_005.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_006.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_007.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_008.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "3. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_009.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_010.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_011.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_012.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "4. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_013.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_014.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_015.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_016.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "5. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_017.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_018.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_019.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_020.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "6. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_021.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_022.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_023.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_024.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "7. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_025.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_026.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_027.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_028.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "8. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_029.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_030.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_031.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_032.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "9. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_033.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_034.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_035.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_036.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "10. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_037.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_038.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_039.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_040.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "11. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_041.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_042.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_043.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_044.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "12. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_045.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_046.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_047.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_048.csv\n",
+      "model": "gpt-5.4-medium"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/content-templates",
+      "prompt": "13. use skill /translate-ru-to-en-csv-edition чтобы перевести\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_049.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_050.csv\n/Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/simple_drag_new/13473_batch_051.csv\n",
+      "model": "gpt-5.4-medium"
+    }
+  ]
+}

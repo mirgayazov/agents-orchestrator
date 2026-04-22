@@ -1,0 +1,444 @@
+{
+  "max_worktrees_per_repo": 4,
+  "defaults": {
+    "workspace": null,
+    "model": null,
+    "mode": null,
+    "yolo": true,
+    "trust": true,
+    "print": true,
+    "worktree": false,
+    "worktree_base": null,
+    "pre_run": null,
+    "extra_flags": null
+  },
+  "tasks": [
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-primary-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-primary-school, затем изучи все проблемы карточки 3457 (и ее скриптов 3937,4006,4126) в этом репозитории вот тут перечислены все проблемы: 1 чанк: в тексте square на triangle для генераций \"equilateral_triangles\", исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 14163 (и ее скриптов 22318,22319,22320) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 31498 (и ее скриптов 24821) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 31499 (и ее скриптов 24821) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-primary-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-primary-school, затем изучи все проблемы карточки 6002 (и ее скриптов 7572,7129,8278) в этом репозитории вот тут перечислены все проблемы: Перевод кривой, надо и в answer и в solution поменять текст на The perimeter of the shape is [input]. В хинте decide на solve., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 18686 (и ее скриптов 20971) в этом репозитории вот тут перечислены все проблемы: дублирует 3 генерацию из карточки 31500, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5722 (и ее скриптов 6551,6547,6560,6552) в этом репозитории вот тут перечислены все проблемы: поменять expand на sort; correct на proper; incorrect, irregular на improper; ordinal на common; (1-3 чанк), исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5723 (и ее скриптов 6556,6773) в этом репозитории вот тут перечислены все проблемы: заменить \"higlight the whole part\" на \"Express as a mixed fraction or integer\", исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5724 (и ее скриптов 6583,6584) в этом репозитории вот тут перечислены все проблемы: заменить \"higlight the whole part\" на \"Express as a mixed fraction or integer\", исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5725 (и ее скриптов 6618) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×; заменить Мишу и Свету на индийцев, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5726 (и ее скриптов 6588,8595) в этом репозитории вот тут перечислены все проблемы: заменить \"inverse\" на \"reciprocal\", исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-international-content",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-international-content, затем изучи все проблемы карточки 27084 (и ее скриптов 34082,34081) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак деления: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака деления на единый символ ÷; в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×; заменить \"higlight the whole part\" на \"Express as a mixed fraction or integer\", исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5573 (и ее скриптов 6462,6467) в этом репозитории вот тут перечислены все проблемы: локализовать имя с Ira на Isha, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5574 (и ее скриптов 6674,6675) в этом репозитории вот тут перечислены все проблемы: локализовать имя с Ira на Isha, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5578 (и ее скриптов 6606,6660,4343,6559) в этом репозитории вот тут перечислены все проблемы: заменить текст в бабле на \"The reciprocal of a number is a number which, when multiplied by the original number, gives 1.\" (чанки 1 и 2); заменить девочку в чанке 4?, исправь все описанные проблемы и просьбы. (для справки: скрипт 4343 лежит в отдельной папке если что - /Users/kamilmirgayazov/dinolabforever/content-templates/src/templates/russian_language/rule/4343.json)",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5616 (и ее скриптов 6692,6609,6720) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак деления: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака деления на единый символ ÷, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5617 (и ее скриптов 6678,6631) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак деления: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака деления на единый символ ÷, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5720 (и ее скриптов 8595,6638) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×; в карточке не локализован знак деления: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака деления на единый символ ÷, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13088 (и ее скриптов 20818) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13089 (и ее скриптов 20819) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×; в карточке не локализован знак деления: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака деления на единый символ ÷, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 12773 (и ее скриптов 20630) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13090 (и ее скриптов 21109) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13091 (и ее скриптов 21509,20912) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×; исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13092 (и ее скриптов 21029) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 12774 (и ее скриптов 20630) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13093 (и ее скриптов 21154,20932) в этом репозитории вот тут перечислены все проблемы: в подсказках деления столбиком (perform long division): исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13094 (и ее скриптов 21231) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 12775 (и ее скриптов 20630) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 10626 (и ее скриптов 15801,15802,15803,15804,15805) в этом репозитории вот тут перечислены все проблемы: лвл3 карточка 15803.5 - 15803.8: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 10651 (и ее скриптов 15806,15807,15808,15809) в этом репозитории вот тут перечислены все проблемы: лвл3 на синей плашке белый текст вышел на белое поле и не читается, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 10660 (и ее скриптов 15814,15815,15816) в этом репозитории вот тут перечислены все проблемы: 1) на синей плашке белый текст вышел на белое поле и не читается 2) лвл3: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 10867 (и ее скриптов 16425,16426) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 10868 (и ее скриптов 16427,16428,16429,16430) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 11079 (и ее скриптов 16684,16685,16686,16687) в этом репозитории вот тут перечислены все проблемы: лвл4: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 11080 (и ее скриптов 16688,16689,16690,16691) в этом репозитории вот тут перечислены все проблемы: лвл2: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 11082 (и ее скриптов 16696,16697,16698,16699) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 11083 (и ее скриптов 16700) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 10970 (и ее скриптов 16841,16842,16843) в этом репозитории вот тут перечислены все проблемы: на линейке: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 10971 (и ее скриптов 16844,16845,16846,16847) в этом репозитории вот тут перечислены все проблемы: в лвл3: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 10973 (и ее скриптов 16848,16849,16850) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 11239 (и ее скриптов 17133,17134,17135) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 11241 (и ее скриптов 17139,17140,17141) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 11513 (и ее скриптов 17672,17673,17674,17675) в этом репозитории вот тут перечислены все проблемы: на линейке: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 5322 (и ее скриптов 6508,6331) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 6209 (и ее скриптов 7265,7561,7637) в этом репозитории вот тут перечислены все проблемы: на лвл2 ничего не происходит. надо чинить!, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 6279 (и ее скриптов 7614,29439) в этом репозитории вот тут перечислены все проблемы: лвл 2 текст слипся без пробелов, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-international-content",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-international-content, затем изучи все проблемы карточки 26885 (и ее скриптов 33708,33709) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×; в карточке не локализован знак деления: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака деления на единый символ ÷, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 6694 (и ее скриптов 8820,29439,29483) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 6775 (и ее скриптов 8747,8790,8686,8679) в этом репозитории вот тут перечислены все проблемы: лвл3: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 7104 (и ее скриптов 9162,9435,9141) в этом репозитории вот тут перечислены все проблемы: лвл2: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 7105 (и ее скриптов 9138,9180,9140) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 7106 (и ее скриптов 9132) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 14034 (и ее скриптов 22149,22150) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 14178 (и ее скриптов 22349,22350) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 3893 (и ее скриптов 4574,4596,4623) в этом репозитории вот тут перечислены все проблемы: лвл2: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13174 (и ее скриптов 21189,21326,21453) в этом репозитории вот тут перечислены все проблемы: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13175 (и ее скриптов 21156,21125) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×; в карточке дроби отображаются без горизонтальной черты между числителем и знаменателем: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и привести отображение дробей к корректному виду с горизонтальной чертой, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 13385 (и ее скриптов 21560,21472,21499) в этом репозитории вот тут перечислены все проблемы: лвл2: исправить разделитель запятую на основе инструкции по следующему абсолютному пути /Users/kamilmirgayazov/dinolabforever/prompts/decimal_separator.yaml, прочитать инструкцию и на основе этого внести исправления., исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 6209 (и ее скриптов 7265,7561,7637) в этом репозитории вот тут перечислены все проблемы: на лвл2 ничего не происходит. надо чинить!, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 8841 (и ее скриптов 13906,13907,13908,13909) в этом репозитории вот тут перечислены все проблемы: в карточке не локализован знак умножения: нужно проверить все файлы связанные с карточкой (файлы локализации/js скрипты и тд) и заменить все возможные варианты знака умножения на единый символ крестика ×, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    },
+    {
+      "workspace": "/Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school",
+      "prompt": "перейди в папку/репозиторий /Users/kamilmirgayazov/dinolabforever/dinolab-content-high-school, затем изучи все проблемы карточки 7451 (и ее скриптов 10008,10108,10092) в этом репозитории вот тут перечислены все проблемы: слишком сложно: убрать ии уровень 3, убрать отрицательные углы в уровнях 1 и 2, исправь все описанные проблемы и просьбы.",
+      "model": "claude-opus-4-7-thinking-high",
+      "worktree": true,
+      "worktree_base": "master"
+    }
+  ]
+}
